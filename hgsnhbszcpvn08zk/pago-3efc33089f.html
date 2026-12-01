@@ -34,7 +34,7 @@ ol{margin:8px 0 0;padding-left:20px}li{margin-bottom:5px}
 </style></head><body><div class="wrap">
 
 <h1>Dos transferencias a Fabian</h1>
-<p class="sub">Alquiler de diciembre del apartamento y el ajuste de 300 €. Primero pasas el dinero de PayPal a Santander, luego envías desde Santander.</p>
+<p class="sub">Alquiler de diciembre del apartamento y el ajuste de 300 €, a la cuenta DKB de Fabian como siempre. Primero pasas el dinero de PayPal a Santander, luego envías desde Santander.</p>
 
 <div class="card">
   <span class="n">Paso 1 · PayPal (muymaleguerrapt)</span>
@@ -45,9 +45,9 @@ ol{margin:8px 0 0;padding-left:20px}li{margin-bottom:5px}
 </div>
 
 <div class="card">
-  <span class="n">Paso 2 · Santander → Fabian</span>
+  <span class="n">Paso 2 · Santander → Fabian (DKB)</span>
   <div class="amt">750,00 €</div>
-  <div class="what">Alquiler de diciembre, Rua D. Carlos I 24. Fabian lo paga el mismo día a Paixão &amp; Rosa.</div>
+  <div class="what">Alquiler de diciembre, Rua D. Carlos I 24. Fabian lo pasa a su Volksbank y paga a Paixão &amp; Rosa.</div>
   <div class="f"><div class="lab">Importe</div><div class="val">750,00</div>
     <button class="c" data-v="750.00">Copiar importe</button></div>
   <div class="f"><div class="lab">Concepto</div><div class="val">ALQUILER DICIEMBRE MADEIRA</div>
@@ -55,7 +55,7 @@ ol{margin:8px 0 0;padding-left:20px}li{margin-bottom:5px}
 </div>
 
 <div class="card">
-  <span class="n">Paso 3 · Santander → Fabian</span>
+  <span class="n">Paso 3 · Santander → Fabian (DKB)</span>
   <div class="amt">300,00 €</div>
   <div class="what">El ajuste acordado para noviembre/diciembre. Por separado, para que el alquiler quede limpio en los extractos.</div>
   <div class="f"><div class="lab">Importe</div><div class="val">300,00</div>
@@ -68,7 +68,7 @@ ol{margin:8px 0 0;padding-left:20px}li{margin-bottom:5px}
   <b>En la app de Santander</b>
   <ol>
     <li>Espera a que llegue el dinero de PayPal (saldo ≈ 1.290 €).</li>
-    <li>Transferir → elige a <b>Fabian</b> en tus beneficiarios (es la cuenta Volksbank, la misma del regalo del 19.11.).</li>
+    <li>Transferir → elige a <b>Fabian (DKB)</b> en tus beneficiarios: la misma cuenta a la que mandas siempre el alquiler (termina en <b>…4839 01</b>). <b>No</b> la Volksbank.</li>
     <li>Si puedes, elige <b>transferencia inmediata</b>: el alquiler ya vence.</li>
     <li>Pega importe y concepto. Envía. Repite con el paso 3.</li>
   </ol>
@@ -76,12 +76,12 @@ ol{margin:8px 0 0;padding-left:20px}li{margin-bottom:5px}
 </div>
 
 <details class="hint" style="margin-top:18px">
-  <summary><b>¿Fabian no aparece en tus beneficiarios?</b></summary>
+  <summary><b>¿La cuenta DKB de Fabian no aparece en tus beneficiarios?</b></summary>
   <div class="f" style="border-top:0;margin-top:12px"><div class="lab">Nombre</div><div class="val" id="nm2"></div>
     <button class="c" id="bn2">Copiar nombre</button></div>
   <div class="f"><div class="lab">IBAN</div><div class="val mono" id="ib2"></div>
     <button class="c" id="bi2">Copiar IBAN</button></div>
-  <div class="f"><div class="lab">Banco</div><div class="val">Volksbank Mittelhessen · BIC VBMHDE5FXXX</div></div>
+  <div class="f"><div class="lab">Banco</div><div class="val">DKB (Deutsche Kreditbank) · BIC BYLADEM1001</div></div>
 </details>
 
 <script>
@@ -91,7 +91,7 @@ ol{margin:8px 0 0;padding-left:20px}li{margin-bottom:5px}
     document.getElementById('nm'+n).textContent=nm.join(' ');
     document.getElementById('bi'+n).setAttribute('data-v',ib.join(''));
     document.getElementById('bn'+n).setAttribute('data-v',nm.join(' '));}
-  put(2,['DE24','5139','0000','0025','4312','00'],['Fabian','Dewald']);
+  put(2,['DE84','1203','0000','1071','4839','01'],['Fabian','Dewald']);
   function copy(t,btn){
     var old=btn.textContent;
     function done(){btn.textContent='Copiado ✓';btn.classList.add('ok');
